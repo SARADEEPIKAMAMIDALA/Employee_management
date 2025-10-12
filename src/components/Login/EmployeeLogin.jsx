@@ -206,6 +206,7 @@
 
 import { useState } from "react";
 import { Users, Mail, Lock } from "lucide-react";
+import "./LoginDashboard.css";
 
 const EmployeeLogin = ({ onLogin }) => {
   const [credentials, setCredentials] = useState({ email: "", password: "" });

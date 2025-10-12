@@ -558,7 +558,6 @@ import LeaveCard from "./LeaveCard";
 import AttendanceCard from "./AttendanceCard";
 import ProfileCard from "./ProfileCard";
 
-
 const EmployeeDashboard = ({ user, onLogout }) => {
   const [activeTab, setActiveTab] = useState("overview");
 
