@@ -210,7 +210,7 @@ const HRSignUp = () => {
     setMessage(null);
     setMessageType(null);
     try {
-      const response = await fetch("http://localhost:8081/api/auth/hr/signup", {
+      const response = await fetch("http://localhost:7070/api/auth/hr/signup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(credentials),
