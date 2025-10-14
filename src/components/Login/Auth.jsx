@@ -156,6 +156,11 @@
 // };
 
 // export default Auth;
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> 9110b8f8695fdd9a77d92b8c00191786b3275644
 "use client";
 
 import { useState } from "react";
