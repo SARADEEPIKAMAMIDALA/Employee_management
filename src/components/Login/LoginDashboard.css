@@ -208,12 +208,7 @@ body{
 .container.active .toggle-right{
     transform: translateX(200%);
 } */
-<<<<<<< HEAD
- /* ---------- Layout ---------- */
-=======
 
-
->>>>>>> 9110b8f8695fdd9a77d92b8c00191786b3275644
 .login-container {
   min-height: 100vh;
   display: flex;
